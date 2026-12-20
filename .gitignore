@@ -1,0 +1,13 @@
+*.bkp
+*.bak
+*.dbf
+*.ctl
+*.arc
+*.dmp
+*.log
+__pycache__/
+.env
+credentials.json
+token.json
+RMAN/
+.git_backup/
